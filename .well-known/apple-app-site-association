@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "GUL527Y7BK.com.snhoups.snhoup",
+        "paths": [
+          "/share/*",
+          "/v/*"
+        ],
+        "components": [
+          {
+            "/": "/share/*"
+          },
+          {
+            "/": "/v/*"
+          }
+        ]
+      }
+    ]
+  }
+}

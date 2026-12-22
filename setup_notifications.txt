@@ -1,0 +1,12 @@
+# Run these commands in your terminal (cmd or PowerShell) from the project folder:
+# cd d:\xampp\htdocs\SHNOUP-laravel
+
+# 1. Migrate the notifications table
+php artisan migrate --path=database/migrations/2026_07_11_000001_create_notifications_table.php
+
+# 2. Seed sample notifications for the admin user
+php artisan db:seed --class=NotificationSeeder
+
+# 3. Clear route cache (since we added new routes)
+php artisan route:clear
+php artisan config:clear

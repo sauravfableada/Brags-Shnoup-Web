@@ -1,0 +1,360 @@
+[log] ======================================================
+I/flutter ( 6689): ┌──────────────────────────────────────────────────────────────
+I/flutter ( 6689): │ HTTP Method: POST
+I/flutter ( 6689): │ Request URL: https://business.shnoup.com/wp-json/brags/v1/vendor/profile
+I/flutter ( 6689): │ Response Status: 500
+I/flutter ( 6689): │ Response Content Length: 14546
+I/flutter ( 6689): │ Response Body: {
+[log] ================ API RESPONSE LOGS ================
+I/flutter ( 6689):     "message": "SQLSTATE[42S22]: Column not found: 1054 Unknown column 'avatar_url' in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: shnoup_db, SQL: update `users` set `dokan_profile_settings` = {\"store_name\":\"Fablead technology\",\"phone\":\"+919712324963\",\"address\":{\"street_1\":\"adajan\",\"street_2\":\"askon\",\"city\":\"surat\",\"zip\":\"395006\",\"country\":\"United Kingdom\",\"state\":\"gujrat\"},\"store_description\":null,\"address_1\":null,\"address_2\":null,\"city\":null,\"state\":null,\"zip_code\":null,\"store_seo\":{\"store_meta_description\":\"fablead technology\"},\"store_logo\":\"https:\\/\\/business.shnoup.com\\/storage\\/store_logos\\/1786960869_scaled_1000004696.jpg\",\"avatar_url\":\"https:\\/\\/business.shnoup.com\\/storage\\/store_logos\\/1786960869_scaled_1000004696.jpg\"}, `avatar_url` = https://business.shnoup.com/storage/store_logos/1786960869_scaled_1000004696.jpg, `users`.`updated_at` = 2026-08-17 15:31:09 where `id` = 8)",
+I/flutter ( 6689):     "
+[log] API URL: https://business.shnoup.com/wp-json/brags/v1/vendor/profile
+I/flutter ( 6689): └──────────────────────────────────────────────────────────────
+[log] Response Status Code: 500
+[log] Response Body: {
+    "message": "SQLSTATE[42S22]: Column not found: 1054 Unknown column 'avatar_url' in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: shnoup_db, SQL: update `users` set `dokan_profile_settings` = {\"store_name\":\"Fablead technology\",\"phone\":\"+919712324963\",\"address\":{\"street_1\":\"adajan\",\"street_2\":\"askon\",\"city\":\"surat\",\"zip\":\"395006\",\"country\":\"United Kingdom\",\"state\":\"gujrat\"},\"store_description\":null,\"address_1\":null,\"address_2\":null,\"city\":null,\"state\":null,\"zip_code\":null,\"store_seo\":{\"store_meta_description\":\"fablead technology\"},\"store_logo\":\"https:\\/\\/business.shnoup.com\\/storage\\/store_logos\\/1786960869_scaled_1000004696.jpg\",\"avatar_url\":\"https:\\/\\/business.shnoup.com\\/storage\\/store_logos\\/1786960869_scaled_1000004696.jpg\"}, `avatar_url` = https://business.shnoup.com/storage/store_logos/1786960869_scaled_1000004696.jpg, `users`.`updated_at` = 2026-08-17 15:31:09 where `id` = 8)",
+    "exception": "Illuminate\\Database\\QueryException",
+    "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Connection.php",
+    "line": 838,
+    "trace": [
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Connection.php",
+            "line": 794,
+            "function": "runQueryCallback",
+            "class": "Illuminate\\Database\\Connection",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Connection.php",
+            "line": 597,
+            "function": "run",
+            "class": "Illuminate\\Database\\Connection",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Connection.php",
+            "line": 549,
+            "function": "affectingStatement",
+            "class": "Illuminate\\Database\\Connection",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php",
+            "line": 4234,
+            "function": "update",
+            "class": "Illuminate\\Database\\Connection",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php",
+            "line": 1266,
+            "function": "update",
+            "class": "Illuminate\\Database\\Query\\Builder",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php",
+            "line": 1316,
+            "function": "update",
+            "class": "Illuminate\\Database\\Eloquent\\Builder",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php",
+            "line": 1233,
+            "function": "performUpdate",
+            "class": "Illuminate\\Database\\Eloquent\\Model",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/app/Http/Controllers/VendorAuthController.php",
+            "line": 713,
+            "function": "save",
+            "class": "Illuminate\\Database\\Eloquent\\Model",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php",
+            "line": 46,
+            "function": "updateProfile",
+            "class": "App\\Http\\Controllers\\VendorAuthController",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+            "line": 265,
+            "function": "dispatch",
+            "class": "Illuminate\\Routing\\ControllerDispatcher",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+            "line": 211,
+            "function": "runController",
+            "class": "Illuminate\\Routing\\Route",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+            "line": 822,
+            "function": "run",
+            "class": "Illuminate\\Routing\\Route",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 180,
+            "function": "Illuminate\\Routing\\{closure}",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/app/Http/Middleware/JwtAuthenticate.php",
+            "line": 60,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "App\\Http\\Middleware\\JwtAuthenticate",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php",
+            "line": 50,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Routing\\Middleware\\SubstituteBindings",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+            "line": 821,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+            "line": 800,
+            "function": "runRouteWithinStack",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+            "line": 764,
+            "function": "runRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+            "line": 753,
+            "function": "dispatchToRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+            "line": 200,
+            "function": "dispatch",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 180,
+            "function": "Illuminate\\Foundation\\Http\\{closure}",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php",
+            "line": 31,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php",
+            "line": 51,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php",
+            "line": 27,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php",
+            "line": 109,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php",
+            "line": 61,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\HandleCors",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php",
+            "line": 58,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php",
+            "line": 22,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php",
+            "line": 26,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+            "line": 175,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+            "line": 144,
+            "function": "sendRequestThroughRouter",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/vendor/laravel/framework/src/Illuminate/Foundation/Application.php",
+            "line": 1220,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "/var/www/business/public/index.php",
+            "line": 20,
+            "function": "handleRequest",
+            "class": "Illuminate\\Foundation\\Application",
+            "type": "->"
+        }
+    ]
+}
+[log] ==================================================
+[log] _uploadSellerLogo ERROR: Error During Communication: Server error. StatusCode: 500
+[log] _uploadSellerLogo STACKTRACE: #0      responses (package:snhoup/api_services/response.dart:63:7)
+#1      SellerDashboardProvider.updateSellerProfileMultipart (package:snhoup/features/seller_dashboard/provider/seller_dashboard_provider.dart:135:12)
+<asynchronous suspension>
+#2      _EditSellerPublicProfileScreenState._uploadSellerLogo (package:snhoup/features/seller_dashboard/pages/edit_seller_public_profile_screen.dart:227:24)
+<asynchronous suspension>
+#3      _EditSellerPublicProfileScreenState._pickSellerLogo (package:snhoup/features/seller_dashboard/pages/edit_seller_public_profile_screen.dart:351:11)
+<asynchronous suspension>
+
